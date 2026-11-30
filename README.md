@@ -1,10 +1,9 @@
 # PYTHON mini projects
 
-![Python](https://www.python.org/downloads/:badgeContent)
+[![Python](https://shields.io)](https://python.org)
 
-- My qrcode : it's creat a qrcode of a link
-- password generator : it's creat random password
-- Python small codes : There is some small python projects
-- text to speach generator : it's convert the text into an audio file
-- cafe management system : it's a simple cafe management system
-  
+- **My QR Code**: Creates a QR code from a link
+- **Password Generator**: Creates a random password
+- **Python Small Codes**: A collection of small Python projects
+- **Text to Speech Generator**: Converts text into an audio file
+- **Cafe Management System**: A simple cafe management system
