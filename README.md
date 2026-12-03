@@ -1,6 +1,6 @@
 # PYTHON mini projects
 
-[![Python](https://shields.io)](https://python.org)
+[![Static Badge](https://img.shields.io/badge/Python-gray?style=for-the-badge&logo=Python&link=left)](https://www.python.org)
 
 - **My QR Code**: Creates a QR code from a link
 - **Password Generator**: Creates a random password
