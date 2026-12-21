@@ -30,8 +30,8 @@ label.pack()
 button = Button(window, text="Click Me", command=click_fun)
 button.pack()
 button.config(font=('Ink Free',50,'bold'))
-button.config(bg='#ff6200')
-button.config(fg='#fffb1f')
+button.config(bg='#ff6200')  #background
+button.config(fg='#fffb1f')  #foreground
 button.config(activebackground='#FF0000')
 button.config(activeforeground='#fffb1f')
 #image = PhotoImage(file='point_emoji.png')

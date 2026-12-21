@@ -9,6 +9,8 @@ def click():
     #label2.pack()
 
 window = Tk()
+icon = PhotoImage(file='ado_dev.png')
+window.iconphoto(True, icon) 
 window.config(bg="#720ff3")
 
 button = Button(window,text='Do not click me')
