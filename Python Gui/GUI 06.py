@@ -46,25 +46,25 @@ Lb.insert(4, "C#")
 Lb.config(height = Lb.size()) #set the height of the listbox to the number of items in it
 
 entry = Entry(window)
-entry.pack(side = LEFT, anchor = 'nw')
+entry.pack()
 entry.config(font = ("constantic"))
 
 addButton = Button(window,
                        text = "+",
                         command = add)
-addButton.pack( anchor = 'ne')
+addButton.pack()
 
 submitButton = Button(window,
                        text = "Submit",
                         command = submitButton)
 
-submitButton.pack(side = LEFT, anchor = 's')
+submitButton.pack()
 
 
 deleteButton = Button(window,
                        text = "Delete",
                         command = delete)
 
-deleteButton.pack(side = BOTTOM, anchor = 'se')
+deleteButton.pack()
 
 window.mainloop()

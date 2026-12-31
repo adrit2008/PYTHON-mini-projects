@@ -6,6 +6,8 @@ from tkinter import *
 
 
 window = Tk()
+icon = PhotoImage(file='ado_dev.png')
+window.iconphoto(True, icon) 
 
 food = ["pizza", "hamburger", "hotdog"]
 #pizzaImage = PhotoImage(file='pizza.png')
